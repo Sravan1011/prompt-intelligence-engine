@@ -1,0 +1,94 @@
+{
+  "image_styles": {
+    "photorealistic": {
+      "descriptors": ["photorealistic", "high detail", "realistic lighting", "professional photography", "high resolution", "8K quality"],
+      "lighting": ["natural lighting", "studio lighting", "golden hour", "soft ambient light"],
+      "composition": ["rule of thirds", "leading lines", "symmetrical", "balanced composition"],
+      "camera": ["DSLR", "50mm lens", "shallow depth of field", "bokeh effect"]
+    },
+    "cinematic": {
+      "descriptors": ["cinematic", "movie-like", "dramatic", "epic scale", "widescreen aspect ratio"],
+      "lighting": ["dramatic lighting", "rim lighting", "volumetric fog", "god rays", "chiaroscuro"],
+      "composition": ["wide angle shot", "establishing shot", "low angle", "dutch angle"],
+      "color": ["color grading", "teal and orange", "desaturated", "high contrast"]
+    },
+    "artistic": {
+      "descriptors": ["artistic interpretation", "expressive", "creative", "stylized"],
+      "styles": ["oil painting", "watercolor", "impressionist", "art nouveau", "pop art", "abstract"],
+      "techniques": ["brush strokes", "palette knife", "mixed media", "texture"],
+      "mood": ["dreamlike", "surreal", "whimsical", "melancholic", "vibrant"]
+    },
+    "minimalist": {
+      "descriptors": ["minimalist", "clean", "simple", "elegant", "modern"],
+      "elements": ["negative space", "geometric shapes", "limited color palette", "flat design"],
+      "composition": ["centered", "symmetrical", "balanced", "uncluttered"],
+      "colors": ["monochromatic", "black and white", "pastel", "muted tones"]
+    },
+    "fantasy": {
+      "descriptors": ["fantasy art", "magical", "otherworldly", "enchanted", "mystical"],
+      "elements": ["glowing effects", "magical particles", "ethereal light", "floating elements"],
+      "atmosphere": ["atmospheric", "mysterious", "epic", "legendary"],
+      "inspiration": ["concept art", "game art", "fantasy illustration"]
+    },
+    "retro": {
+      "descriptors": ["vintage", "retro", "nostalgic", "classic", "old-school"],
+      "eras": ["1950s aesthetic", "1980s style", "art deco", "Victorian era"],
+      "effects": ["film grain", "faded colors", "vignette", "sepia tone"],
+      "quality": ["aged", "weathered", "distressed", "analog"]
+    }
+  },
+  "text_styles": {
+    "formal": {
+      "tone": ["professional", "formal", "academic", "business-like"],
+      "structure": ["well-organized", "logical flow", "clear sections", "proper citations"],
+      "language": ["precise vocabulary", "technical terms", "objective", "third-person"]
+    },
+    "creative": {
+      "tone": ["imaginative", "expressive", "artistic", "emotional"],
+      "structure": ["narrative flow", "descriptive passages", "varied pacing"],
+      "language": ["vivid imagery", "metaphors", "sensory details", "poetic"]
+    },
+    "casual": {
+      "tone": ["friendly", "conversational", "relaxed", "approachable"],
+      "structure": ["informal organization", "personal anecdotes", "bullet points"],
+      "language": ["simple words", "contractions", "colloquialisms", "first-person"]
+    },
+    "technical": {
+      "tone": ["precise", "detailed", "instructional", "analytical"],
+      "structure": ["step-by-step", "numbered lists", "diagrams", "specifications"],
+      "language": ["technical jargon", "exact measurements", "definitions", "examples"]
+    },
+    "persuasive": {
+      "tone": ["compelling", "convincing", "authoritative", "engaging"],
+      "structure": ["strong opening", "supporting evidence", "call to action"],
+      "language": ["powerful words", "rhetorical questions", "statistics", "testimonials"]
+    }
+  },
+  "code_styles": {
+    "clean_code": {
+      "principles": ["readable", "maintainable", "well-documented", "modular"],
+      "practices": ["meaningful variable names", "single responsibility", "DRY principle", "comments"],
+      "structure": ["proper indentation", "consistent formatting", "organized imports"]
+    },
+    "production_ready": {
+      "requirements": ["error handling", "input validation", "logging", "security"],
+      "quality": ["unit tests", "integration tests", "code review ready", "optimized"],
+      "documentation": ["docstrings", "README", "API documentation", "examples"]
+    },
+    "beginner_friendly": {
+      "characteristics": ["simple logic", "extensive comments", "clear variable names", "step-by-step"],
+      "practices": ["basic patterns", "avoid complexity", "educational", "well-explained"]
+    }
+  },
+  "mood_descriptors": {
+    "positive": ["uplifting", "joyful", "energetic", "inspiring", "hopeful", "peaceful"],
+    "dark": ["moody", "mysterious", "ominous", "dramatic", "intense", "brooding"],
+    "neutral": ["balanced", "calm", "serene", "subtle", "understated", "contemplative"],
+    "vibrant": ["colorful", "dynamic", "lively", "bold", "striking", "vivid"]
+  },
+  "quality_modifiers": {
+    "resolution": ["4K", "8K", "high resolution", "ultra HD", "detailed", "sharp"],
+    "detail": ["highly detailed", "intricate", "fine details", "texture-rich", "elaborate"],
+    "professional": ["professional quality", "commercial grade", "studio quality", "polished"]
+  }
+}

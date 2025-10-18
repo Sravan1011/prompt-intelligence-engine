@@ -1,0 +1,97 @@
+{
+  "image_templates": [
+    {
+      "name": "professional_photo",
+      "template": "A professional photograph of {subject}, featuring {details}, captured with {camera_settings}, in {lighting_condition}, {style_modifiers}",
+      "example": "A professional photograph of a modern office space, featuring clean lines and natural materials, captured with shallow depth of field, in natural daylight, photorealistic style with high resolution"
+    },
+    {
+      "name": "artistic_render",
+      "template": "Create a {art_style} rendering of {subject}, with emphasis on {key_elements}, using {color_palette}, {mood} atmosphere, {quality_specs}",
+      "example": "Create a cinematic rendering of a futuristic city, with emphasis on dramatic lighting and scale, using teal and orange color palette, epic atmosphere, 4K quality"
+    },
+    {
+      "name": "character_portrait",
+      "template": "Portrait of {character_description}, {pose_and_expression}, {clothing_details}, {background}, {lighting}, {artistic_style}",
+      "example": "Portrait of a wise elderly wizard, gentle smile and knowing eyes, wearing ornate robes with mystical symbols, ethereal background, soft rim lighting, fantasy art style"
+    }
+  ],
+  "text_templates": [
+    {
+      "name": "article",
+      "template": "Write a {length} {tone} article about {topic}, covering {key_points}, for {target_audience}, in {format} format",
+      "example": "Write a 1000-word informative article about renewable energy, covering solar and wind technologies, for general readers, in blog post format"
+    },
+    {
+      "name": "story",
+      "template": "Write a {genre} story about {protagonist} who {conflict}. Include {setting_details}, {character_development}, and end with {resolution_type}. Tone: {tone}. Length: {word_count} words",
+      "example": "Write a science fiction story about a space engineer who discovers an alien signal. Include detailed space station setting, character growth through challenges, and end with open-ended resolution. Tone: thoughtful and suspenseful. Length: 1500 words"
+    },
+    {
+      "name": "tutorial",
+      "template": "Create a step-by-step {tutorial_type} tutorial on {topic}, including {requirements}, explaining {concepts}, with {examples}, for {skill_level} level",
+      "example": "Create a step-by-step beginner tutorial on Python web scraping, including required libraries, explaining HTTP requests and HTML parsing, with practical examples, for beginner level"
+    }
+  ],
+  "code_templates": [
+    {
+      "name": "function",
+      "template": "Write a {language} function that {purpose}. Requirements: {requirements}. Include {documentation_level} documentation, {error_handling}, and {optimization}",
+      "example": "Write a Python function that processes CSV data and generates statistical summaries. Requirements: handle missing values, support multiple file formats. Include comprehensive documentation, robust error handling, and memory optimization"
+    },
+    {
+      "name": "class",
+      "template": "Create a {language} class for {purpose}, with methods for {methods}, properties {properties}, {design_pattern} design pattern, {code_quality} code quality",
+      "example": "Create a Python class for database connection management, with methods for connect, disconnect, execute_query, properties for connection_status, singleton design pattern, production-ready code quality"
+    },
+    {
+      "name": "application",
+      "template": "Develop a {app_type} application that {functionality}. Tech stack: {technologies}. Features: {features}. Code style: {style}. Include {additional_requirements}",
+      "example": "Develop a web application that manages todo lists with user authentication. Tech stack: React, Node.js, MongoDB. Features: CRUD operations, user sessions, responsive design. Code style: clean and modular. Include unit tests and API documentation"
+    }
+  ],
+  "general_templates": [
+    {
+      "name": "detailed_request",
+      "template": "{action_verb} a {adjectives} {subject} that {purpose}, focusing on {focus_areas}, with {style_preference}, ensuring {quality_requirements}",
+      "example": "Create a comprehensive detailed marketing strategy that increases brand awareness, focusing on social media and content marketing, with data-driven approach, ensuring measurable KPIs"
+    },
+    {
+      "name": "comparative",
+      "template": "Compare and contrast {subject_a} and {subject_b} in terms of {comparison_criteria}, providing {analysis_depth}, for {audience}, in {format}",
+      "example": "Compare and contrast renewable and fossil fuel energy in terms of cost, environmental impact, and scalability, providing detailed analysis with data, for policy makers, in report format"
+    },
+    {
+      "name": "problem_solution",
+      "template": "Analyze the problem of {problem}, explain {causes}, propose {solution_type} solutions, including {implementation_details}, considering {constraints}",
+      "example": "Analyze the problem of urban traffic congestion, explain root causes including infrastructure and population density, propose innovative solutions, including smart traffic systems and public transit improvements, considering budget constraints"
+    }
+  ],
+  "enhancement_patterns": [
+    {
+      "pattern": "add_context",
+      "description": "Add situational or background context",
+      "example": "Original: 'Write about climate change' → Enhanced: 'Write an informative article about climate change for high school students, explaining causes, effects, and potential solutions'"
+    },
+    {
+      "pattern": "specify_style",
+      "description": "Add specific style or aesthetic requirements",
+      "example": "Original: 'Mountain picture' → Enhanced: 'Professional landscape photograph of mountain peaks at golden hour with dramatic lighting and cinematic composition'"
+    },
+    {
+      "pattern": "add_constraints",
+      "description": "Include specific constraints or requirements",
+      "example": "Original: 'Sort function' → Enhanced: 'Python sort function with O(n log n) complexity, handling edge cases, with comprehensive error handling and unit tests'"
+    },
+    {
+      "pattern": "define_audience",
+      "description": "Specify the target audience",
+      "example": "Original: 'Explain quantum computing' → Enhanced: 'Explain quantum computing in simple terms for business executives, focusing on practical applications'"
+    },
+    {
+      "pattern": "add_examples",
+      "description": "Request specific examples or use cases",
+      "example": "Original: 'Design patterns' → Enhanced: 'Explain the Observer design pattern with concrete examples from real-world applications, including code samples in Python'"
+    }
+  ]
+}

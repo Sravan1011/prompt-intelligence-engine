@@ -1,0 +1,62 @@
+[
+  {
+    "original": "cat photo",
+    "improved": "A professional photograph of a majestic cat with detailed fur texture, in natural lighting, high resolution, photorealistic style",
+    "category": "image",
+    "score_improvement": 0.6
+  },
+  {
+    "original": "write about space",
+    "improved": "Write a detailed article about space exploration, including historical context, current missions, and future possibilities. Use engaging language and include specific examples. Target audience: general readers interested in science",
+    "category": "text",
+    "score_improvement": 0.5
+  },
+  {
+    "original": "sort function",
+    "improved": "Develop a Python function that sorts a list of integers using the quicksort algorithm. Include proper error handling for invalid inputs, add docstrings for documentation, and optimize for performance. Include unit tests",
+    "category": "code",
+    "score_improvement": 0.7
+  },
+  {
+    "original": "sunset image",
+    "improved": "Create a cinematic photograph of a dramatic sunset over the ocean, with vibrant orange and purple hues, golden hour lighting, professional composition following the rule of thirds, 4K resolution",
+    "category": "image",
+    "score_improvement": 0.65
+  },
+  {
+    "original": "make a logo",
+    "improved": "Design a modern minimalist logo for a tech startup, using geometric shapes, clean lines, and a professional color palette of blue and gray. Vector format, suitable for both digital and print use",
+    "category": "image",
+    "score_improvement": 0.6
+  },
+  {
+    "original": "fantasy story",
+    "improved": "Write an engaging fantasy short story featuring a reluctant hero's journey through a magical forest. Include vivid descriptions of the setting, well-developed characters with clear motivations, and a compelling plot with rising action and satisfying resolution. Tone: adventurous yet thoughtful. Length: 1000-1500 words",
+    "category": "text",
+    "score_improvement": 0.7
+  },
+  {
+    "original": "calculator app",
+    "improved": "Develop a web-based calculator application using HTML, CSS, and JavaScript. Include basic operations (addition, subtraction, multiplication, division), error handling for division by zero, responsive design for mobile devices, and clean, maintainable code with comments",
+    "category": "code",
+    "score_improvement": 0.65
+  },
+  {
+    "original": "mountain landscape",
+    "improved": "Generate a breathtaking landscape photograph of snow-capped mountain peaks at sunrise, with dramatic lighting, misty valleys below, rich color grading, wide-angle perspective, National Geographic style, ultra-high resolution",
+    "category": "image",
+    "score_improvement": 0.7
+  },
+  {
+    "original": "explain AI",
+    "improved": "Write a clear, accessible explanation of artificial intelligence for a general audience. Cover the basics of how AI works, real-world applications, benefits and challenges, and future implications. Use concrete examples and analogies. Maintain an informative yet conversational tone. Length: 500-800 words",
+    "category": "text",
+    "score_improvement": 0.6
+  },
+  {
+    "original": "data visualization",
+    "improved": "Create a Python script using matplotlib or seaborn to visualize time-series data with interactive charts. Include options for different chart types (line, bar, scatter), proper axis labels and legends, color-coded categories, and export functionality. Add error handling and input validation",
+    "category": "code",
+    "score_improvement": 0.65
+  }
+]
